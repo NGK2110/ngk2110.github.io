@@ -36,7 +36,7 @@ Outside research, I love playing squash, badminton and football, and I am a pass
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src='images/TILDE_teaser.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[P1] [TILDE: TILt-based Distributional Erasure for Concept Unlearning]() *<span style="color: gray;">(under-review)</span>*
+[P1] [TILDE: TILt-based Distributional Erasure for Concept Unlearning](https://arxiv.org/abs/2607.06432) *<span style="color: gray;">(under-review)</span>*
 
 **Naveen George**, Naoki Murata, Yuhta Takida, Konda Reddy Mopuri, Yuki Mitsufuji
 
