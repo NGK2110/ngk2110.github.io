@@ -19,7 +19,7 @@ redirect_from:
 
 I recently completed my Master's in the [Department of Artificial Intelligence](https://ai.iith.ac.in/index.html), [Indian Institute of Technology Hyderabad](https://www.iith.ac.in), where I had the privilege of being supervised by [Dr. Konda Reddy Mopuri](https://krmopuri.github.io). I was as a Research Scientist intern at [Sony AI, Tokyo](https://ai.sony/) in Deep Generative Modeling team, working with [Naoki Murata](https://ai.sony/people/Naoki-Murata/) and [Yuhta Takida](https://ai.sony/people/Yuhta-Takida/).
 
-My research sits at the intersection of trustworthy AI and generative modeling, focusing on Pareto-optimal trade-offs across safety, reliability, robustness, and performance in diffusion and flow-based models. More recently, I’ve been working self-improving visual world models that help robots learn and adapt from interaction.
+My research sits at the intersection of trustworthy AI and generative modeling, focusing on Pareto-optimal trade-offs across safety, reliability, robustness, and performance in diffusion and flow-based models. More recently, I’ve been working on self-improving visual world models that help robots learn and adapt from interaction.
 
 Outside research, I love playing squash, badminton and football, and I am a passionate supporter of FC Barcelona💙❤️.
 
