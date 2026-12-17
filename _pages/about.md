@@ -48,7 +48,7 @@ Outside research, I love playing squash, badminton and football, and I am a pass
 
 # 📝 Publications 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV 2026</div><img src='images/LACU_teaser.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/TILDE_teaser.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [C3] [TILDE: TILt-based Distributional Erasure for Concept Unlearning](https://openreview.net/forum?id=AH85wPRxxy)
