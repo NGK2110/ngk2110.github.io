@@ -55,7 +55,7 @@ Outside research, I love playing squash, badminton and football, and I am a pass
 
 **Naveen George**, Naoki Murata, Yuhta Takida, Konda Reddy Mopuri, Yuki Mitsufuji
 
-[Paper](https://openreview.net/forum?id=AH85wPRxxy) | Code to be released soon
+[Paper](https://openreview.net/forum?id=AH85wPRxxy) \| Code to be released soon
 
 </div>
 </div>
