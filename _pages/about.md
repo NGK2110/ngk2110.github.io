@@ -24,6 +24,8 @@ My research interests are in Deep Generative Models and Computer Vision, with a 
 Outside research, I love playing squash, badminton and football, and I am a passionate supporter of FC Barcelona💙❤️.
 
 # 🔥 News
+- *2026.12*: Our work titled [TILDE: TILt-based Distributional Erasure for Concept Unlearning](https://openreview.net/forum?id=AH85wPRxxy) paper accepted to **ICLR 2027, California**.
+- *2026.10*: Presented my Unlearning works in **Google DeepMind APAC Research Symposium 2026**.
 - *2026.06*: Our work titled [Locality-Aware Continual Unlearning for Diffusion Models](https://arxiv.org/abs/2512.02657) paper accepted to **ECCV 2026, Sweden**.
 - *2026.04*: Awarded **Research Excellence** Award from IIT Hyderabad.
 - *2025.12*: [CVPR work](https://openaccess.thecvf.com/content/CVPR2025/html/George_The_Illusion_of_Unlearning_The_Unstable_Nature_of_Machine_Unlearning_CVPR_2025_paper.html) selected for Vision India, ICVGIP 2025.
@@ -31,20 +33,32 @@ Outside research, I love playing squash, badminton and football, and I am a pass
 - *2025.02*: Our work titled [Illusion Of Unlearning](https://openaccess.thecvf.com/content/CVPR2025/html/George_The_Illusion_of_Unlearning_The_Unstable_Nature_of_Machine_Unlearning_CVPR_2025_paper.html) paper accepted to **CVPR 2025, Nashville**.
 - *2024.06*: Awarded **Reliance Foundation Postgraduate Scholarship** <span style="color: red;">(Top 100 students nationwide)</span>
 
-# 📝 Pre-print
+<!-- # 📝 Pre-print
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src='images/TILDE_teaser.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[P1] [TILDE: TILt-based Distributional Erasure for Concept Unlearning](https://arxiv.org/abs/2607.06432) *<span style="color: gray;">(under-review)</span>*
+[P1] [TILDE: TILt-based Distributional Erasure for Concept Unlearning](https://openreview.net/forum?id=AH85wPRxxy) *<span style="color: gray;">(under-review)</span>*
 
 **Naveen George**, Naoki Murata, Yuhta Takida, Konda Reddy Mopuri, Yuki Mitsufuji
 
-[Paper](https://arxiv.org/abs/2607.06432)
+[Paper](https://openreview.net/forum?id=AH85wPRxxy)
 </div>
-</div>
+</div> -->
 
 # 📝 Publications 
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV 2026</div><img src='images/LACU_teaser.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[C3] [TILDE: TILt-based Distributional Erasure for Concept Unlearning](https://openreview.net/forum?id=AH85wPRxxy)
+
+**Naveen George**, Naoki Murata, Yuhta Takida, Konda Reddy Mopuri, Yuki Mitsufuji
+
+[Paper](https://openreview.net/forum?id=AH85wPRxxy) | Code to be released soon
+
+</div>
+</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV 2026</div><img src='images/LACU_teaser.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -102,7 +116,7 @@ Outside research, I love playing squash, badminton and football, and I am a pass
 </div>
 
 # 📋 Academic Service
-- Conference Reviewer: ICML'25 ([MUGen](https://mugenworkshop.github.io)), ICVGIP'25
+- Conference Reviewer: ICLR'27, ICML'25 ([MUGen](https://mugenworkshop.github.io)), ICVGIP'25
 - Journal Reviewer: TIP
 
 # 👨🏻‍🏫 Teaching Experience
